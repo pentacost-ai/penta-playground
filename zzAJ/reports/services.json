@@ -1,0 +1,48 @@
+{
+  "ComplySAM": {
+    "CybersecurityServices": {
+      "Services": [
+        "Fractional Chief Information Security Officer (CISO)",
+        "Security Strategy, Plan & Roadmap",
+        "Security Operations (EDR, XDR, MDR, RMM, etc)",
+        "Pen Testing & vulnerability scanning",
+        "Incident Response",
+        "Policy Management",
+        "Disaster Recovery/Business Continuity",
+        "Security Awareness Training",
+        "Customer, Prospect & Audit Liaison",
+        "Unlimited hours with CISO",
+        "Hybrid Infrastructure",
+        "Cloud Cyber Assessment"
+      ]
+    },
+    "PrivacyServices": {
+      "Services": [
+        "Fractional Data Protection Officer (DPO) or Privacy Officer",
+        "Privacy Strategy, Plan & Roadmap",
+        "Privacy Software",
+        "AI Strategy & Assessments",
+        "Consumer Rights Tracking",
+        "Privacy Awareness Training",
+        "Compliance & Sales Liaison",
+        "Regulations such as CCPA/CPRA, FERPA, HIPAA, GDPR, PIPEDA",
+        "Complaint process & requests if violations against privacy law or regulations",
+        "Website & Domain Assessments",
+        "ISO 27701"
+      ]
+    },
+    "ComplianceAndGovernanceServices": {
+      "Services": [
+        "Outsourced Compliance or Internal Audit Department",
+        "Risk Assessments & Management",
+        "Gap Analysis, Fulfilment & Remediation Services",
+        "Policy Documentation, Design, & Creation",
+        "Audit Evidence Collection",
+        "Audit, Investor, Customer Liaison",
+        "Security Privacy Questionnaires & Vendor Management",
+        "Frameworks (CMMC, HIPAA, SOC 2, ISO 27001/27002, PCI, DMF, more)",
+        "Assessment Reports"
+      ]
+    }
+  }
+}

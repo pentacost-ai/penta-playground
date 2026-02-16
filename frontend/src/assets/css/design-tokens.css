@@ -1,0 +1,17 @@
+/**
+ * Pentecost AI – Design tokens (matches existing public/assets/css color scheme)
+ */
+:root {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-text-muted: #6B7280;
+  --color-nav-active-bg: #374151;
+  --color-gradient-start: #3B3CE6;
+  --color-gradient-end: #1E40AF;
+  --color-card-bg: #111827;
+
+  --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --container-max: 1200px;
+  --radius: 8px;
+  --radius-pill: 9999px;
+}

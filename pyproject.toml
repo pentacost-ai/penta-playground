@@ -1,0 +1,12 @@
+[project]
+name = "pentecost-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "bs4>=0.0.2",
+    "pymongo>=4.15.3",
+    "requests>=2.32.5",
+    "scrapy>=2.13.3",
+]

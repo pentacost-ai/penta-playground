@@ -1,0 +1,45 @@
+I can help with that. To get started, I’ll need a bit more information:
+
+1) Your input data
+- The list of churches you scraped (URLs or the HTML/CSS you captured)
+- Any assets you already have (logos, brand colors, screenshots)
+- The scope: how many churches?
+
+2) Your goal
+- Do you want a consolidated, shared style guide (a unified theme), or a per-church style guide?
+- Where will the new theme be used? (Website, app, print, slides)
+- Any constraints or preferences? (Accessibility targets like WCAG AA/AAA, brand tone, typography preferences, platform like WordPress/Elementor, Squarespace, custom React, etc.)
+
+What I’ll deliver
+- Color extraction: primary/secondary/neutral palettes per church, with HEX/RGB, and contrast checks
+- Typography extraction: font families, weights, sizes, line-heights, usage patterns
+- UI elements: buttons, links, forms, cards, nav, footer patterns
+- Imagery style: photography treatment, iconography, illustration style
+- Voice and tone cues from copy
+- Consolidated insights: common patterns vs. outliers
+- Wireframe: low-fidelity wireframes for a new unified theme (homepage, sermon detail, events, give/donate, ministries, about/contact), with content hierarchy and component list
+- Component library outline: tokens (colors, type, spacing), components, and layout grid
+
+How you can provide the data
+Option A: URLs
+- Send the list of church site URLs (10–30 is ideal). I’ll crawl key pages (home, sermons, events, about, give).
+
+Option B: Files
+- Paste or upload representative HTML/CSS snippets or screenshots for each church.
+
+Option C: CSV/JSON
+- Provide fields like name, url, primary_hex, secondary_hex, fonts, notes if you already scraped some.
+
+Once I have the inputs, I’ll:
+- Parse styles: read linked stylesheets and inline CSS, compute the dominant brand palette, and identify used fonts (including fallback stacks)
+- Check contrast ratios (WCAG) and flag issues
+- Summarize style guide per church and propose a normalized token set
+- Propose a new theme wireframe and component set, and map old styles to the new system
+
+If you want to move forward now, please share:
+- The list of URLs (or data)
+- The target platform (e.g., WordPress + Gutenberg)
+- Accessibility target (AA or AAA)
+- Any must-keep brand elements (logo colors, type)
+
+I can also provide a quick example workflow on one URL if you share a single site first.

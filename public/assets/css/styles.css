@@ -1,0 +1,85 @@
+/* Pentecost AI Color Scheme */
+
+/* Base Colors */
+:root {
+    --color-bg: #000000;
+    --color-text: #ffffff;
+    --color-text-muted: #6B7280; /* Gray for subtle emphasis */
+    --color-nav-active-bg: #374151; /* Dark gray for active nav background */
+
+    /* Gradient colors for buttons */
+    --color-gradient-start: #3B3CE6; /* Bright blue */
+    --color-gradient-end: #1E40AF;   /* Dark blue / purple */
+}
+
+/* Body and background */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-text);
+}
+
+/* Accent text (like "Ethics") */
+.text-accent {
+    color: var(--color-text-muted);
+}
+
+/* Navigation */
+nav {
+    background-color: var(--color-bg);
+}
+
+nav a {
+    color: var(--color-text);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+}
+
+nav a.active,
+nav a:hover {
+    background-color: var(--color-nav-active-bg);
+    border-radius: 4px;
+}
+
+/* Button with gradient */
+.btn-gradient {
+    background: linear-gradient(90deg, var(--color-gradient-start), var(--color-gradient-end));
+    color: var(--color-text);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 9999px; /* pill shape */
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-gradient:hover {
+    filter: brightness(110%);
+}
+
+/* Utility classes */
+.text-center {
+    text-align: center;
+}
+
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+
+.mt-6 {
+    margin-top: 1.5rem;
+}
+
+/*TODO: make responsive, add flexbox, use adaptive layout, responsive images, responsive typography*/
