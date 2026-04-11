@@ -1,0 +1,15 @@
+{
+    "name": "aj/penta-playground",
+    "autoload": {
+        "psr-4": {
+            "Aj\\PentaPlayground\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AJ Javadi",
+            "email": "amirjavadi25@gmail.com"
+        }
+    ],
+    "require": {}
+}
